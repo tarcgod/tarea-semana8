@@ -1,0 +1,5 @@
+La seguridad digital en plataformas comunitarias y procesos participativos es fundamental porque estos entornos dependen enteramente
+de la confianza de sus usuarios para funcionar. Si una comunidad siente que sus datos personales, opiniones o propuestas están
+expuestos a filtraciones o de alguna forma comprometidos, la participación disminuye drásticamente. Además, proteger estas
+herramientas evita que actores maliciosos alteren las decisiones colectivas mediante spam, suplantación de identidad o ataques que
+ saturen el sistema, garantizando así un espacio de debate democrático, transparente, confiable y realmente seguro para todos.

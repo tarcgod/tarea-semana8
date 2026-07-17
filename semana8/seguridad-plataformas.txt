@@ -1,0 +1,6 @@
+echo "1. Moderación activa y reporte de contenido: Implementar herramientas de denuncia comunitaria para identificar y eliminar rápidamente spam, enlaces maliciosos o contenido ofensivo." > seguridad-plataformas.txt
+echo "2. Encriptación de datos en tránsito y almacenamiento: Asegurar que tanto las contraseñas como las bases de datos de los usuarios estén cifradas con algoritmos fuertes (como bcrypt)." >> seguridad-plataformas.txt
+echo "3. Control de acceso basado en roles (RBAC): Definir permisos estrictos para que solo los administradores o moderadores autorizados puedan editar la configuración o acceder a datos sensibles de los miembros." >> seguridad-plataformas.txt
+echo "4. Validación y depuración de datos de entrada: Sanitizar cualquier texto, enlace o archivo que suban los usuarios a la plataforma para prevenir ataques como inyecciones SQL o Cross-Site Scripting (XSS)." >> seguridad-plataformas.txt
+echo "5. Políticas claras de privacidad y consentimiento: Informar de forma transparente qué datos se recolectan, para qué se usan y dar la opción a los usuarios de eliminar su cuenta e historial cuando lo deseen." >> seguridad-plataformas.txt
+cat seguridad-plataformas.txt

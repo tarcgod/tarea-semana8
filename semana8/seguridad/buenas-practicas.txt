@@ -1,0 +1,4 @@
+echo "1. Usar autenticación de dos factores (2FA)" > buenas-practicas.txt
+echo "2. Realizar copias de seguridad periódicas" >> buenas-practicas.txt
+echo "3. Evitar hacer clic en enlaces sospechosos" >> buenas-practicas.txt
+cat buenas-practicas.txt

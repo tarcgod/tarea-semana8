@@ -1,0 +1,6 @@
+echo "1. Información de los comandos:" > sistema.txt
+echo "   - 'uname -a' muestra toda la información del sistema operativo y del kernel (nombre del sistema, versión, arquitectura del procesador y fecha de compilación)." >> sistema.txt
+echo "   - 'whoami' muestra el nombre del usuario con la sesión activa actualmente en la terminal." >> sistema.txt
+echo "" >> sistema.txt
+echo "2. Utilidad al administrar un servidor:" >> sistema.txt
+echo "   - Conocer los detalles del sistema y del usuario activo ayuda a validar los privilegios con los que estamos operando, diagnosticar incompatibilidades de software, aplicar parches de seguridad adecuados al kernel y garantizar que las aplicaciones se instalen en la arquitectura correcta." >> sistema.txt
